@@ -1,16 +1,6 @@
 {
-  "last_updated": "2026-12-10T01:32:50Z",
+  "last_updated": "2026-12-11T04:28:06Z",
   "runs": [
-    {
-      "run_id": "20260830_152158",
-      "timestamp": "2026-08-30T15:21:58Z",
-      "monitors_done": 13,
-      "cash_quotes": 0,
-      "award_slots": 0,
-      "alerts": 0,
-      "errors": 0,
-      "rapidapi_used": 10
-    },
     {
       "run_id": "20260831_180114",
       "timestamp": "2026-08-31T18:01:14Z",
@@ -994,6 +984,16 @@
     {
       "run_id": "20261210_013250",
       "timestamp": "2026-12-10T01:32:50Z",
+      "monitors_done": 13,
+      "cash_quotes": 0,
+      "award_slots": 0,
+      "alerts": 0,
+      "errors": 0,
+      "rapidapi_used": 10
+    },
+    {
+      "run_id": "20261211_042806",
+      "timestamp": "2026-12-11T04:28:06Z",
       "monitors_done": 13,
       "cash_quotes": 0,
       "award_slots": 0,
